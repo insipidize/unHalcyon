@@ -1,0 +1,62 @@
+profile.POTATO=Potato
+profile.LOW=Low
+profile.MEDIUM=Medium
+profile.HIGH=High
+profile.ULTRA=Ultra
+
+screen.LIGHTING=Lighting
+screen.ATMOSPHERE=Atmosphere
+screen.WATER=Water
+screen.POST=Post-processing
+
+option.SHADOWS=Shadows
+option.SHADOWS.comment=Real-time sun and moon shadows. The single biggest performance cost in the pack.
+option.SHADOW_FILTER=Shadow Softening
+option.SHADOW_FILTER.comment=How many shadow samples are taken per pixel. More samples give a wider, smoother shadow edge.
+value.SHADOW_FILTER.0=Sharp (1)
+value.SHADOW_FILTER.1=Soft (4)
+value.SHADOW_FILTER.2=Softest (8)
+option.COLORED_SHADOWS=Coloured Shadows
+option.COLORED_SHADOWS.comment=Stained glass tints the light passing through it, and water casts moving caustics on whatever is below it. Draws translucent blocks into the shadow map.
+option.shadowMapResolution=Shadow Resolution
+option.shadowMapResolution.comment=Higher is sharper but slower and uses more video memory.
+option.shadowDistance=Shadow Distance
+option.shadowDistance.comment=How far from the player shadows are drawn, in blocks. Beyond this, skylight is used instead.
+option.sunPathRotation=Sun Angle
+option.sunPathRotation.comment=Tilts the path of the sun so shadows fall at an angle.
+option.BLOCKLIGHT_STRENGTH=Torch Light Strength
+option.MIN_LIGHT=Cave Brightness
+option.MIN_LIGHT.comment=Brightness of areas with no light at all.
+option.EMISSIVE_BLOCKS=Glowing Blocks
+option.EMISSIVE_BLOCKS.comment=Lava, glowstone, froglights and similar blocks glow on their own.
+option.HANDLIGHT=Handheld Light
+option.HANDLIGHT.comment=Held torches, lanterns and other light sources light up their surroundings.
+option.CAUSTICS=Underwater Caustics
+option.CAUSTICS.comment=Rippling light on surfaces while the camera is underwater.
+
+option.FOG_DENSITY=Fog Density
+option.WAVING_PLANTS=Waving Plants
+option.WAVING_PLANTS.comment=Grass, crops and leaves sway in the wind.
+option.AURORA=Aurora
+option.AURORA.comment=Northern lights in the night sky, also reflected in water.
+option.AURORA_STRENGTH=Aurora Strength
+option.END_SKY_QUALITY=End Sky
+option.END_SKY_QUALITY.comment=The End always has its custom sky with stars and the eclipse. This sets how detailed the nebula is.
+value.END_SKY_QUALITY.0=Simple
+value.END_SKY_QUALITY.1=Nebula
+value.END_SKY_QUALITY.2=Detailed
+option.LIGHT_SHAFTS=Light Shafts
+option.LIGHT_SHAFTS.comment=Rays of light around the sun and moon when something partly blocks them.
+option.SHAFT_SAMPLES=Light Shaft Quality
+
+option.WATER_WAVES=Water Waves
+option.WATER_WAVES.comment=The water surface rises, falls and ripples.
+option.WATER_ALPHA=Shallow Water Opacity
+option.WATER_ALPHA.comment=How see-through shallow water is. Deep water is always nearly opaque.
+
+option.BLOOM=Bloom
+option.BLOOM.comment=Soft glow around bright areas.
+option.BLOOM_STRENGTH=Bloom Strength
+option.EXPOSURE=Exposure
+option.SATURATION=Saturation
+option.VIGNETTE=Vignette

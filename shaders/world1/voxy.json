@@ -1,0 +1,31 @@
+{
+    "version": 1,
+    "excludeLodsFromVanillaDepth": false,
+    "opaqueDrawBuffers": [0],
+    "translucentDrawBuffers": [0],
+    "blending": {
+        -1: "SRC_ALPHA ONE_MINUS_SRC_ALPHA ONE ONE_MINUS_SRC_ALPHA"
+    },
+    "samplers": [],
+    "uniforms": [
+        "vxRenderDistance",
+        "vxProjInv",
+        "vxModelViewInv",
+        "gbufferModelViewInverse",
+        "sunPosition",
+        "shadowLightPosition",
+        "cameraPosition",
+        "fogColor",
+        "rainStrength",
+        "frameTimeCounter",
+        "far",
+        "viewWidth",
+        "viewHeight",
+        "nightVision",
+        "blindness",
+        "isEyeInWater",
+        "eyeBrightnessSmooth",
+        "heldBlockLightValue",
+        "heldBlockLightValue2"
+    ]
+}
