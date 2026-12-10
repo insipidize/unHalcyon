@@ -87,17 +87,33 @@ vec3 surfaceLight(vec3 N, vec2 lm, vec3 playerPos, vec3 shadowPos, vec3 lightCol
     vec3 light = baseLight(lm, dist);
     sunVis = 0.0;
 #ifdef OVERWORLD
-    light += ambientCol * (lm.y * lm.y * (0.62 + 0.38 * N.y));
+    //light += ambientCol * (lm.y * lm.y * (0.62 + 0.38 * N.y)); [-]
 
     float NdotL = max(dot(N, lightDir), 0.0);
     NdotL = mix(NdotL, 0.7, foliage * 0.6);
 
     // Skylight stands in for shadows where the shadow map does not reach.
     vec3 vis = vec3(smoothstep(0.75, 0.95, lm.y));
+
+    float ambientShadow = 1.0;
 #ifdef USE_SHADOWS
     float fade = clamp(dist / shadowDistance * 6.0 - 5.0, 0.0, 1.0);
     if (fade < 1.0 && NdotL > 0.001) vis = mix(getShadow(shadowPos), vis, fade);
+
+    float shadowAmt = 1.0 - clamp(
+        (vis.r + vis.g + vis.b) / 3.0,
+        0.0,
+        1.0
+    );
+
+    ambientShadow = mix(1.0, 0.5, shadowAmt);
 #endif
+
+    // reduce ambient light calculation inside shadows
+
+    light += ambientCol
+        * (lm.y * lm.y * (0.62 + 0.38 * N.y))
+        * ambientShadow;
 
 #if defined CAUSTICS && !defined USE_SHADOW_TINT
     // Fallback caustics while the camera is underwater. With coloured shadows
