@@ -106,7 +106,7 @@ vec3 surfaceLight(vec3 N, vec2 lm, vec3 playerPos, vec3 shadowPos, vec3 lightCol
         1.0
     );
 
-    ambientShadow = mix(1.0, 0.5, shadowAmt);
+e for     ambientShadow = mix(1.0, 0.95, shadowAmt);
 #endif
 
     // reduce ambient light calculation inside shadows
